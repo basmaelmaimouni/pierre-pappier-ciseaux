@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>Pierre · Feuille · Ciseaux</h1>
+      <p class="subtitle">Battez l'ordinateur !</p>
+    </header>
+
+    <section class="scoreboard">
+      <div class="score-box">
+        <h2>Joueur</h2>
+        <p id="playerScore" class="score">0</p>
+      </div>
+      <div class="rounds-box">
+        <span>Parties</span>
+        <strong id="rounds">0</strong>
+      </div>
+      <div class="score-box">
+        <h2>Ordinateur</h2>
+        <p id="computerScore" class="score">0</p>
+      </div>
+    </section>
+
+    <section class="arena" id="arena">
+      <div class="card" id="playerCard">
+        <div id="playerChoice" class="big-icon">?</div>
+        <span class="label">Vous</span>
+      </div>
+      <div class="vs">VS</div>
+      <div class="card" id="computerCard">
+        <div id="computerChoice" class="big-icon">?</div>
+        <span class="label">Ordinateur</span>
+      </div>
+    </section>
+
+    <p id="result">En attente de votre choix...</p>
+
+    <h3>Faites votre choix</h3>
+    <section class="choices">
+      <button class="choice" data-choice="pierre">
+        <span class="icon" data-icon="pierre"></span>
+        <span>Pierre</span>
+      </button>
+      <button class="choice" data-choice="feuille">
+        <span class="icon" data-icon="feuille"></span>
+        <span>Feuille</span>
+      </button>
+      <button class="choice" data-choice="ciseaux">
+        <span class="icon" data-icon="ciseaux"></span>
+        <span>Ciseaux</span>
+      </button>
+    </section>
+
+    <button id="resetBtn">↻ Réinitialiser</button>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
